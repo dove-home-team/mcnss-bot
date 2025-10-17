@@ -19,7 +19,7 @@ repositories {
 
 buildConfig {
     className("BuildConstants")
-    packageName("org.example.mirai.plugin")
+    packageName("io.github.dovehometeam.mirai.plugin")
     useKotlinOutput()
 
     buildConfigField("String", "VERSION", "\"${project.version}\"")
